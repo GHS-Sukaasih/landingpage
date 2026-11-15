@@ -1,13 +1,13 @@
-// Data Keuangan GHS - Terakhir diperbarui: 2026-11-13 14:03 WIB
+// Data Keuangan GHS - Terakhir diperbarui: 2026-11-15 10:57 WIB
 window.GHS_FINANCE_DATA = {
-  "updated_at": "2026-11-13 14:03 WIB",
+  "updated_at": "2026-11-15 10:57 WIB",
   "portal_url": "https://ghs.supd2.net",
-  "saldo_kas": 5207038.0,
-  "total_pemasukan": 47900000.0,
-  "count_pemasukan": 891,
-  "total_pengeluaran": 42692962.0,
-  "count_pengeluaran": 106,
-  "saldo_cash": 5067038.0,
+  "saldo_kas": 5177038.0,
+  "total_pemasukan": 47970000.0,
+  "count_pemasukan": 892,
+  "total_pengeluaran": 42792962.0,
+  "count_pengeluaran": 107,
+  "saldo_cash": 5037038.0,
   "saldo_digital": 140000.0,
   "warga": {
     "total": 73,
@@ -37,8 +37,8 @@ window.GHS_FINANCE_DATA = {
     },
     {
       "kategori": "Operasional Ronda",
-      "total": 1500000.0,
-      "count": 15
+      "total": 1600000.0,
+      "count": 16
     },
     {
       "kategori": "Acara Warga",
@@ -69,11 +69,29 @@ window.GHS_FINANCE_DATA = {
   "kategori_pemasukan": [
     {
       "kategori": "Iuran Bulanan Warga",
-      "total": 47900000.0,
-      "count": 891
+      "total": 47970000.0,
+      "count": 892
     }
   ],
   "transaksi_terbaru": [
+    {
+      "tanggal": "2026-11-15",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-10 - RIYAN (D18) (Iyuran bulanan)",
+      "nominal": 70000.0,
+      "metode_kas": "Cash",
+      "nama_warga": "RIYAN"
+    },
+    {
+      "tanggal": "2026-11-14",
+      "jenis": "Pengeluaran",
+      "kategori": "Operasional Ronda",
+      "uraian": "Konsumsi petugas ronda",
+      "nominal": 100000.0,
+      "metode_kas": "Cash",
+      "nama_warga": "Petugas ronda blok E"
+    },
     {
       "tanggal": "2026-11-12",
       "jenis": "Pemasukan",
@@ -145,24 +163,6 @@ window.GHS_FINANCE_DATA = {
       "nominal": 210000.0,
       "metode_kas": "Cash",
       "nama_warga": "ARIS"
-    },
-    {
-      "tanggal": "2026-11-04",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-10 - ARIFIN (E2)",
-      "nominal": 70000.0,
-      "metode_kas": "Cash",
-      "nama_warga": "ARIFIN"
-    },
-    {
-      "tanggal": "2026-11-04",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Oktober",
-      "nominal": 70000.0,
-      "metode_kas": "Cash",
-      "nama_warga": "ILHAM"
     }
   ],
   "arus_bulanan": [
@@ -193,8 +193,8 @@ window.GHS_FINANCE_DATA = {
     },
     {
       "periode": "2026-11",
-      "pemasukan": 2950000.0,
-      "pengeluaran": 2100000.0
+      "pemasukan": 3020000.0,
+      "pengeluaran": 2200000.0
     }
   ]
 };
