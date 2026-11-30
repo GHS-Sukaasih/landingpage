@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-15 10:57 WIB",
+  "updated_at": "2026-11-30 16:59 WIB",
   "portal_url": "https://ghs.supd2.net",
-  "saldo_kas": 5177038.0,
-  "total_pemasukan": 47970000.0,
-  "count_pemasukan": 892,
-  "total_pengeluaran": 42792962.0,
-  "count_pengeluaran": 107,
-  "saldo_cash": 5037038.0,
-  "saldo_digital": 140000.0,
+  "saldo_kas": 5467038.0,
+  "total_pemasukan": 48460000.0,
+  "count_pemasukan": 898,
+  "total_pengeluaran": 42992962.0,
+  "count_pengeluaran": 109,
+  "saldo_cash": 5187038.0,
+  "saldo_digital": 280000.0,
   "warga": {
     "total": 73,
     "dihuni": 62,
@@ -36,8 +36,8 @@
     },
     {
       "kategori": "Operasional Ronda",
-      "total": 1600000.0,
-      "count": 16
+      "total": 1800000.0,
+      "count": 18
     },
     {
       "kategori": "Acara Warga",
@@ -68,11 +68,83 @@
   "kategori_pemasukan": [
     {
       "kategori": "Iuran Bulanan Warga",
-      "total": 47970000.0,
-      "count": 892
+      "total": 48460000.0,
+      "count": 898
     }
   ],
   "transaksi_terbaru": [
+    {
+      "tanggal": "2026-11-28",
+      "jenis": "Pengeluaran",
+      "kategori": "Operasional Ronda",
+      "uraian": "Ronda blok c & b",
+      "nominal": 100000.0,
+      "metode_kas": "Cash",
+      "nama_warga": "Besus"
+    },
+    {
+      "tanggal": "2026-11-28",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-11 - RATNO (E8)",
+      "nominal": 70000.0,
+      "metode_kas": "Cash",
+      "nama_warga": "RATNO"
+    },
+    {
+      "tanggal": "2026-11-27",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-11 - SUPRIYADI (D15)",
+      "nominal": 70000.0,
+      "metode_kas": "Cash",
+      "nama_warga": "SUPRIYADI"
+    },
+    {
+      "tanggal": "2026-11-27",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-11 - DENIS (C9)",
+      "nominal": 70000.0,
+      "metode_kas": "Digital",
+      "nama_warga": "DENIS"
+    },
+    {
+      "tanggal": "2026-11-26",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-11 - IRFAN (E1) (Oktober dan November)",
+      "nominal": 140000.0,
+      "metode_kas": "Cash",
+      "nama_warga": "IRFAN"
+    },
+    {
+      "tanggal": "2026-11-25",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-11 - DWI H (E4)",
+      "nominal": 70000.0,
+      "metode_kas": "Digital",
+      "nama_warga": "DWI H"
+    },
+    {
+      "tanggal": "2026-11-21",
+      "jenis": "Pengeluaran",
+      "kategori": "Operasional Ronda",
+      "uraian": "Tim 1 blok A",
+      "nominal": 100000.0,
+      "metode_kas": "Cash",
+      "nama_warga": "Agung blok A"
+    },
+    {
+      "tanggal": "2026-11-15",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-10 - DEDE (E9) (Iyuran bulanan)",
+      "nominal": 70000.0,
+      "metode_kas": "Cash",
+      "nama_warga": "DEDE"
+    },
     {
       "tanggal": "2026-11-15",
       "jenis": "Pemasukan",
@@ -90,78 +162,6 @@
       "nominal": 100000.0,
       "metode_kas": "Cash",
       "nama_warga": "Petugas ronda blok E"
-    },
-    {
-      "tanggal": "2026-11-12",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Oktober",
-      "nominal": 70000.0,
-      "metode_kas": "Cash",
-      "nama_warga": "VIRGO"
-    },
-    {
-      "tanggal": "2026-11-12",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-10 - ARIF (C10)",
-      "nominal": 70000.0,
-      "metode_kas": "Cash",
-      "nama_warga": "ARIF"
-    },
-    {
-      "tanggal": "2026-11-12",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Oktober",
-      "nominal": 70000.0,
-      "metode_kas": "Cash",
-      "nama_warga": "AGUNG"
-    },
-    {
-      "tanggal": "2026-11-12",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Oktober",
-      "nominal": 70000.0,
-      "metode_kas": "Cash",
-      "nama_warga": "NASIR"
-    },
-    {
-      "tanggal": "2026-11-07",
-      "jenis": "Pengeluaran",
-      "kategori": "Operasional Ronda",
-      "uraian": "Konsumsi ronda malam Minggu blok D",
-      "nominal": 100000.0,
-      "metode_kas": "Cash",
-      "nama_warga": "Ilham ketua ronda"
-    },
-    {
-      "tanggal": "2026-11-04",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Oktober",
-      "nominal": 70000.0,
-      "metode_kas": "Cash",
-      "nama_warga": "ERI"
-    },
-    {
-      "tanggal": "2026-11-04",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Oktober",
-      "nominal": 70000.0,
-      "metode_kas": "Cash",
-      "nama_warga": "DONI"
-    },
-    {
-      "tanggal": "2026-11-04",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Juli, Agustus, September",
-      "nominal": 210000.0,
-      "metode_kas": "Cash",
-      "nama_warga": "ARIS"
     }
   ],
   "arus_bulanan": [
@@ -192,8 +192,8 @@
     },
     {
       "periode": "2026-11",
-      "pemasukan": 3020000.0,
-      "pengeluaran": 2200000.0
+      "pemasukan": 3510000.0,
+      "pengeluaran": 2400000.0
     }
   ]
 }
