@@ -1,10 +1,10 @@
-// Data Keuangan GHS - Terakhir diperbarui: 2026-11-30 17:26 WIB
+// Data Keuangan GHS - Terakhir diperbarui: 2026-11-30 19:42 WIB
 window.GHS_FINANCE_DATA = {
-  "updated_at": "2026-11-30 17:26 WIB",
+  "updated_at": "2026-11-30 19:42 WIB",
   "portal_url": "https://ghs.supd2.net",
-  "saldo_kas": 5467038.0,
-  "total_pemasukan": 48460000.0,
-  "count_pemasukan": 898,
+  "saldo_kas": 5607038.0,
+  "total_pemasukan": 48600000.0,
+  "count_pemasukan": 900,
   "total_pengeluaran": 42992962.0,
   "count_pengeluaran": 109,
   "saldo_cash": 5187038.0,
@@ -69,11 +69,29 @@ window.GHS_FINANCE_DATA = {
   "kategori_pemasukan": [
     {
       "kategori": "Iuran Bulanan Warga",
-      "total": 48460000.0,
-      "count": 898
+      "total": 48600000.0,
+      "count": 900
     }
   ],
   "transaksi_terbaru": [
+    {
+      "tanggal": "2026-11-30",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-11 (D19 - 3275030409970021)",
+      "nominal": 70000.0,
+      "metode_kas": "Digital",
+      "nama_warga": "3275030409970021"
+    },
+    {
+      "tanggal": "2026-11-30",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-11 (C10 - Arif Muhammad Munggaran)",
+      "nominal": 70000.0,
+      "metode_kas": "Digital",
+      "nama_warga": "Arif Muhammad Munggaran"
+    },
     {
       "tanggal": "2026-11-28",
       "jenis": "Pengeluaran",
@@ -145,24 +163,6 @@ window.GHS_FINANCE_DATA = {
       "nominal": 70000.0,
       "metode_kas": "Cash",
       "nama_warga": "DEDE"
-    },
-    {
-      "tanggal": "2026-11-15",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-10 - RIYAN (D18) (Iyuran bulanan)",
-      "nominal": 70000.0,
-      "metode_kas": "Cash",
-      "nama_warga": "RIYAN"
-    },
-    {
-      "tanggal": "2026-11-14",
-      "jenis": "Pengeluaran",
-      "kategori": "Operasional Ronda",
-      "uraian": "Konsumsi petugas ronda",
-      "nominal": 100000.0,
-      "metode_kas": "Cash",
-      "nama_warga": "Petugas ronda blok E"
     }
   ],
   "arus_bulanan": [
@@ -193,7 +193,7 @@ window.GHS_FINANCE_DATA = {
     },
     {
       "periode": "2026-11",
-      "pemasukan": 3510000.0,
+      "pemasukan": 3650000.0,
       "pengeluaran": 2400000.0
     }
   ]
