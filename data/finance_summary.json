@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-30 21:28 WIB",
+  "updated_at": "2026-11-30 22:09 WIB",
   "portal_url": "https://ghs.supd2.net",
-  "saldo_kas": 5607038.0,
-  "total_pemasukan": 48600000.0,
-  "count_pemasukan": 900,
+  "saldo_kas": 5817038.0,
+  "total_pemasukan": 48810000.0,
+  "count_pemasukan": 902,
   "total_pengeluaran": 42992962.0,
   "count_pengeluaran": 109,
   "saldo_cash": 5187038.0,
-  "saldo_digital": 280000.0,
+  "saldo_digital": 490000.0,
   "warga": {
     "total": 73,
     "dihuni": 62,
@@ -68,11 +68,29 @@
   "kategori_pemasukan": [
     {
       "kategori": "Iuran Bulanan Warga",
-      "total": 48600000.0,
-      "count": 900
+      "total": 48810000.0,
+      "count": 902
     }
   ],
   "transaksi_terbaru": [
+    {
+      "tanggal": "2026-11-30",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-11 - BOBI M (D4) (iuran kas november)",
+      "nominal": 70000.0,
+      "metode_kas": "Digital",
+      "nama_warga": "BOBI M"
+    },
+    {
+      "tanggal": "2026-11-30",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2025-11 - FAJAR (C11) (bayar 2 bulan)",
+      "nominal": 140000.0,
+      "metode_kas": "Digital",
+      "nama_warga": "FAJAR"
+    },
     {
       "tanggal": "2026-11-30",
       "jenis": "Pemasukan",
@@ -144,24 +162,6 @@
       "nominal": 70000.0,
       "metode_kas": "Digital",
       "nama_warga": "DWI H"
-    },
-    {
-      "tanggal": "2026-11-21",
-      "jenis": "Pengeluaran",
-      "kategori": "Operasional Ronda",
-      "uraian": "Tim 1 blok A",
-      "nominal": 100000.0,
-      "metode_kas": "Cash",
-      "nama_warga": "Agung blok A"
-    },
-    {
-      "tanggal": "2026-11-15",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-10 - DEDE (E9) (Iyuran bulanan)",
-      "nominal": 70000.0,
-      "metode_kas": "Cash",
-      "nama_warga": "DEDE"
     }
   ],
   "arus_bulanan": [
@@ -192,7 +192,7 @@
     },
     {
       "periode": "2026-11",
-      "pemasukan": 3650000.0,
+      "pemasukan": 3860000.0,
       "pengeluaran": 2400000.0
     }
   ]
