@@ -1,6 +1,6 @@
-// Data Keuangan GHS - Terakhir diperbarui: 2026-11-30 21:24 WIB
+// Data Keuangan GHS - Terakhir diperbarui: 2026-11-30 21:28 WIB
 window.GHS_FINANCE_DATA = {
-  "updated_at": "2026-11-30 21:24 WIB",
+  "updated_at": "2026-11-30 21:28 WIB",
   "portal_url": "https://ghs.supd2.net",
   "saldo_kas": 5607038.0,
   "total_pemasukan": 48600000.0,
