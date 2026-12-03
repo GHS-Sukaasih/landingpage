@@ -1,14 +1,14 @@
-// Data Keuangan GHS - Terakhir diperbarui: 2026-12-02 15:54 WIB
+// Data Keuangan GHS - Terakhir diperbarui: 2026-12-03 09:50 WIB
 window.GHS_FINANCE_DATA = {
-  "updated_at": "2026-12-02 15:54 WIB",
+  "updated_at": "2026-12-03 09:50 WIB",
   "portal_url": "https://ghs.supd2.net",
-  "saldo_kas": 5817038.0,
-  "total_pemasukan": 48810000.0,
-  "count_pemasukan": 902,
+  "saldo_kas": 6237038.0,
+  "total_pemasukan": 49230000.0,
+  "count_pemasukan": 907,
   "total_pengeluaran": 42992962.0,
   "count_pengeluaran": 109,
   "saldo_cash": 5187038.0,
-  "saldo_digital": 490000.0,
+  "saldo_digital": 910000.0,
   "warga": {
     "total": 73,
     "dihuni": 62,
@@ -69,11 +69,56 @@ window.GHS_FINANCE_DATA = {
   "kategori_pemasukan": [
     {
       "kategori": "Iuran Bulanan Warga",
-      "total": 48810000.0,
-      "count": 902
+      "total": 49230000.0,
+      "count": 907
     }
   ],
   "transaksi_terbaru": [
+    {
+      "tanggal": "2026-12-02",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-12 - FAKIH (A11)",
+      "nominal": 70000.0,
+      "metode_kas": "Digital",
+      "nama_warga": "FAKIH"
+    },
+    {
+      "tanggal": "2026-12-02",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-12 - WAHYU (A4) (Oktober dan November)",
+      "nominal": 140000.0,
+      "metode_kas": "Digital",
+      "nama_warga": "WAHYU"
+    },
+    {
+      "tanggal": "2026-12-02",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-12 - ARIFIN (E2)",
+      "nominal": 70000.0,
+      "metode_kas": "Digital",
+      "nama_warga": "ARIFIN"
+    },
+    {
+      "tanggal": "2026-12-02",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-12 - BESUS (C3)",
+      "nominal": 70000.0,
+      "metode_kas": "Digital",
+      "nama_warga": "BESUS"
+    },
+    {
+      "tanggal": "2026-12-02",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-12 - AMIR (D17) (Iyuran bulanan)",
+      "nominal": 70000.0,
+      "metode_kas": "Digital",
+      "nama_warga": "AMIR"
+    },
     {
       "tanggal": "2026-11-30",
       "jenis": "Pemasukan",
@@ -118,59 +163,9 @@ window.GHS_FINANCE_DATA = {
       "nominal": 100000.0,
       "metode_kas": "Cash",
       "nama_warga": "Besus"
-    },
-    {
-      "tanggal": "2026-11-28",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-11 - RATNO (E8)",
-      "nominal": 70000.0,
-      "metode_kas": "Cash",
-      "nama_warga": "RATNO"
-    },
-    {
-      "tanggal": "2026-11-27",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-11 - SUPRIYADI (D15)",
-      "nominal": 70000.0,
-      "metode_kas": "Cash",
-      "nama_warga": "SUPRIYADI"
-    },
-    {
-      "tanggal": "2026-11-27",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-11 - DENIS (C9)",
-      "nominal": 70000.0,
-      "metode_kas": "Digital",
-      "nama_warga": "DENIS"
-    },
-    {
-      "tanggal": "2026-11-26",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-11 - IRFAN (E1) (Oktober dan November)",
-      "nominal": 140000.0,
-      "metode_kas": "Cash",
-      "nama_warga": "IRFAN"
-    },
-    {
-      "tanggal": "2026-11-25",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-11 - DWI H (E4)",
-      "nominal": 70000.0,
-      "metode_kas": "Digital",
-      "nama_warga": "DWI H"
     }
   ],
   "arus_bulanan": [
-    {
-      "periode": "2026-06",
-      "pemasukan": 2640000.0,
-      "pengeluaran": 2130000.0
-    },
     {
       "periode": "2026-07",
       "pemasukan": 3670000.0,
@@ -195,6 +190,11 @@ window.GHS_FINANCE_DATA = {
       "periode": "2026-11",
       "pemasukan": 3860000.0,
       "pengeluaran": 2400000.0
+    },
+    {
+      "periode": "2026-12",
+      "pemasukan": 420000.0,
+      "pengeluaran": 0
     }
   ]
 };
