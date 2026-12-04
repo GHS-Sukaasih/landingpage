@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-03 10:29 WIB",
+  "updated_at": "2026-12-04 19:38 WIB",
   "portal_url": "https://ghs.supd2.net",
-  "saldo_kas": 6237038.0,
-  "total_pemasukan": 49230000.0,
-  "count_pemasukan": 907,
-  "total_pengeluaran": 42992962.0,
-  "count_pengeluaran": 109,
-  "saldo_cash": 5187038.0,
-  "saldo_digital": 910000.0,
+  "saldo_kas": 5897038.0,
+  "total_pemasukan": 50890000.0,
+  "count_pemasukan": 929,
+  "total_pengeluaran": 44992962.0,
+  "count_pengeluaran": 111,
+  "saldo_cash": 4777038.0,
+  "saldo_digital": 1120000.0,
   "warga": {
     "total": 73,
     "dihuni": 62,
@@ -16,13 +16,13 @@
   "kategori_pengeluaran": [
     {
       "kategori": "Biaya Kebersihan",
-      "total": 16000000.0,
-      "count": 16
+      "total": 17000000.0,
+      "count": 17
     },
     {
       "kategori": "Biaya Keamanan",
-      "total": 16000000.0,
-      "count": 16
+      "total": 17000000.0,
+      "count": 17
     },
     {
       "kategori": "Perawatan Fasum",
@@ -68,100 +68,100 @@
   "kategori_pemasukan": [
     {
       "kategori": "Iuran Bulanan Warga",
-      "total": 49230000.0,
-      "count": 907
+      "total": 50890000.0,
+      "count": 929
     }
   ],
   "transaksi_terbaru": [
     {
-      "tanggal": "2026-12-02",
+      "tanggal": "2026-12-04",
       "jenis": "Pemasukan",
       "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-12 - FAKIH (A11)",
+      "uraian": "Iuran Bulanan 2026-11 - RATNO (E8)",
       "nominal": 70000.0,
-      "metode_kas": "Digital",
-      "nama_warga": "FAKIH"
+      "metode_kas": "Cash",
+      "nama_warga": "RATNO"
     },
     {
-      "tanggal": "2026-12-02",
+      "tanggal": "2026-12-04",
       "jenis": "Pemasukan",
       "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-12 - WAHYU (A4) (Oktober dan November)",
+      "uraian": "Iuran Bulanan 2026-11 - PURBA (E7)",
+      "nominal": 70000.0,
+      "metode_kas": "Cash",
+      "nama_warga": "PURBA"
+    },
+    {
+      "tanggal": "2026-12-04",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-10 - WAHYU (A4) (Oktober dan November)",
       "nominal": 140000.0,
       "metode_kas": "Digital",
       "nama_warga": "WAHYU"
     },
     {
-      "tanggal": "2026-12-02",
+      "tanggal": "2026-12-04",
       "jenis": "Pemasukan",
       "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-12 - ARIFIN (E2)",
-      "nominal": 70000.0,
-      "metode_kas": "Digital",
-      "nama_warga": "ARIFIN"
-    },
-    {
-      "tanggal": "2026-12-02",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-12 - BESUS (C3)",
-      "nominal": 70000.0,
-      "metode_kas": "Digital",
-      "nama_warga": "BESUS"
-    },
-    {
-      "tanggal": "2026-12-02",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-12 - AMIR (D17) (Iyuran bulanan)",
-      "nominal": 70000.0,
-      "metode_kas": "Digital",
-      "nama_warga": "AMIR"
-    },
-    {
-      "tanggal": "2026-11-30",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-11 - BOBI M (D4) (iuran kas november)",
-      "nominal": 70000.0,
-      "metode_kas": "Digital",
-      "nama_warga": "BOBI M"
-    },
-    {
-      "tanggal": "2026-11-30",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2025-11 - FAJAR (C11) (bayar 2 bulan)",
+      "uraian": "Iuran Bulanan 2026-10 - ALDI / MA2 FAZEL (A2) (Oktober dan November)",
       "nominal": 140000.0,
-      "metode_kas": "Digital",
-      "nama_warga": "FAJAR"
-    },
-    {
-      "tanggal": "2026-11-30",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-11 (D19 - ****************)",
-      "nominal": 70000.0,
-      "metode_kas": "Digital",
-      "nama_warga": "****************"
-    },
-    {
-      "tanggal": "2026-11-30",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-11 (C10 - Arif Muhammad Munggaran)",
-      "nominal": 70000.0,
-      "metode_kas": "Digital",
-      "nama_warga": "Arif Muhammad Munggaran"
-    },
-    {
-      "tanggal": "2026-11-28",
-      "jenis": "Pengeluaran",
-      "kategori": "Operasional Ronda",
-      "uraian": "Ronda blok c & b",
-      "nominal": 100000.0,
       "metode_kas": "Cash",
-      "nama_warga": "Besus"
+      "nama_warga": "ALDI / MA2 FAZEL"
+    },
+    {
+      "tanggal": "2026-12-03",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-11 - AMUD (A6) (Hanya sanggup 50)",
+      "nominal": 50000.0,
+      "metode_kas": "Cash",
+      "nama_warga": "AMUD"
+    },
+    {
+      "tanggal": "2026-12-02",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-10 - BU WURI (B7)",
+      "nominal": 70000.0,
+      "metode_kas": "Cash",
+      "nama_warga": "BU WURI"
+    },
+    {
+      "tanggal": "2026-12-02",
+      "jenis": "Pengeluaran",
+      "kategori": "Biaya Kebersihan",
+      "uraian": "Bayar petugas kebersihan",
+      "nominal": 1000000.0,
+      "metode_kas": "Cash",
+      "nama_warga": "Petugas kebersihan"
+    },
+    {
+      "tanggal": "2026-12-02",
+      "jenis": "Pengeluaran",
+      "kategori": "Biaya Keamanan",
+      "uraian": "Bang awang",
+      "nominal": 1000000.0,
+      "metode_kas": "Cash",
+      "nama_warga": "Petugas keamanan"
+    },
+    {
+      "tanggal": "2026-12-02",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-11 - TASRIFIN (E16)",
+      "nominal": 70000.0,
+      "metode_kas": "Cash",
+      "nama_warga": "TASRIFIN"
+    },
+    {
+      "tanggal": "2026-12-02",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-11 - SYARIF (E11)",
+      "nominal": 70000.0,
+      "metode_kas": "Cash",
+      "nama_warga": "SYARIF"
     }
   ],
   "arus_bulanan": [
@@ -192,8 +192,8 @@
     },
     {
       "periode": "2026-12",
-      "pemasukan": 420000.0,
-      "pengeluaran": 0
+      "pemasukan": 2080000.0,
+      "pengeluaran": 2000000.0
     }
   ]
 }
