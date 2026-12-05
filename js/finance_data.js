@@ -1,13 +1,13 @@
-// Data Keuangan GHS - Terakhir diperbarui: 2026-12-05 12:58 WIB
+// Data Keuangan GHS - Terakhir diperbarui: 2026-12-05 13:23 WIB
 window.GHS_FINANCE_DATA = {
-  "updated_at": "2026-12-05 12:58 WIB",
+  "updated_at": "2026-12-05 13:23 WIB",
   "portal_url": "https://ghs.supd2.net",
-  "saldo_kas": 5827038.0,
-  "total_pemasukan": 50820000.0,
-  "count_pemasukan": 928,
+  "saldo_kas": 5897038.0,
+  "total_pemasukan": 50890000.0,
+  "count_pemasukan": 929,
   "total_pengeluaran": 44992962.0,
   "count_pengeluaran": 111,
-  "saldo_cash": 4707038.0,
+  "saldo_cash": 4777038.0,
   "saldo_digital": 1120000.0,
   "warga": {
     "total": 73,
@@ -69,11 +69,20 @@ window.GHS_FINANCE_DATA = {
   "kategori_pemasukan": [
     {
       "kategori": "Iuran Bulanan Warga",
-      "total": 50820000.0,
-      "count": 928
+      "total": 50890000.0,
+      "count": 929
     }
   ],
   "transaksi_terbaru": [
+    {
+      "tanggal": "2026-12-05",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-11 - UJANG (C4)",
+      "nominal": 70000.0,
+      "metode_kas": "Cash",
+      "nama_warga": "UJANG"
+    },
     {
       "tanggal": "2026-12-04",
       "jenis": "Pemasukan",
@@ -154,15 +163,6 @@ window.GHS_FINANCE_DATA = {
       "nominal": 70000.0,
       "metode_kas": "Cash",
       "nama_warga": "TASRIFIN"
-    },
-    {
-      "tanggal": "2026-12-02",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-11 - SYARIF (E11)",
-      "nominal": 70000.0,
-      "metode_kas": "Cash",
-      "nama_warga": "SYARIF"
     }
   ],
   "arus_bulanan": [
@@ -193,7 +193,7 @@ window.GHS_FINANCE_DATA = {
     },
     {
       "periode": "2026-12",
-      "pemasukan": 2010000.0,
+      "pemasukan": 2080000.0,
       "pengeluaran": 2000000.0
     }
   ]
