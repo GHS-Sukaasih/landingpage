@@ -308,6 +308,109 @@
                 renderPopulasiData(window.GHS_POPULATION_DATA);
             }
 
+            // ==============================================================
+            // Informasi Komunitas Non-PII (Ronda 4 minggu, Kerja Bakti, Iuran)
+            // ==============================================================
+            function buildScheduleRow(label, value) {
+                var row = document.createElement('div');
+                row.className = 'schedule-detail';
+                var spanL = document.createElement('span');
+                spanL.textContent = label;
+                var spanR = document.createElement('span');
+                spanR.textContent = value;
+                row.appendChild(spanL);
+                row.appendChild(spanR);
+                return row;
+            }
+
+            function renderCommunityData(data) {
+                if (!data) return;
+                var setText = function(id, val) {
+                    var el = document.getElementById(id);
+                    if (el && val != null) el.textContent = val;
+                };
+
+                // Pengumuman Kerja Bakti
+                var agendaKb = (data.kerja_bakti && data.kerja_bakti.agenda_mendatang) || [];
+                if (agendaKb.length > 0) {
+                    var ag = agendaKb[0];
+                    setText('ann-kb-date', formatTanggalIndo(ag.tanggal));
+                    setText('ann-kb-title', ag.judul);
+                    setText('ann-kb-desc',
+                        'Jadwal: ' + ag.jam + ' di ' + ag.lokasi + ' (' + ag.cakupan_label + ').');
+                }
+
+                // Pengumuman & Jadwal Ronda 4 Minggu
+                var ronda = data.ronda || {};
+                var jadwalRonda = ronda.jadwal_4_minggu || [];
+                if (jadwalRonda.length > 0) {
+                    var r0 = jadwalRonda[0];
+                    setText('ann-ronda-date', formatTanggalIndo(r0.tanggal));
+                    setText('ann-ronda-title', 'Jadwal Ronda: ' + r0.nama_tim);
+                    setText('ann-ronda-desc',
+                        'Sabtu ' + formatTanggalIndo(r0.tanggal) + ' (' + r0.jam + ') — Giliran ' + r0.blok + '.');
+
+                    var rondaEl = document.getElementById('schedule-ronda-details');
+                    if (rondaEl) {
+                        rondaEl.innerHTML = '';
+                        rondaEl.appendChild(buildScheduleRow('Waktu Jaga', ronda.jam || '22:00 – 04:30 WIB'));
+                        jadwalRonda.slice(0, 4).forEach(function(item) {
+                            rondaEl.appendChild(
+                                buildScheduleRow(formatTanggalIndo(item.tanggal), item.nama_tim + ' (' + item.blok + ')')
+                            );
+                        });
+                    }
+                }
+
+                // Jadwal Kegiatan (Kerja Bakti + Rutin)
+                var kegEl = document.getElementById('schedule-kegiatan-details');
+                if (kegEl) {
+                    kegEl.innerHTML = '';
+                    if (agendaKb.length > 0) {
+                        agendaKb.slice(0, 3).forEach(function(ag) {
+                            kegEl.appendChild(buildScheduleRow(ag.judul, formatTanggalIndo(ag.tanggal) + ' (' + ag.jam + ')'));
+                        });
+                    } else {
+                        kegEl.appendChild(buildScheduleRow('Kerja Bakti', 'Menunggu jadwal pengurus'));
+                    }
+                    kegEl.appendChild(buildScheduleRow('Rapat Warga', 'Akhir bulan / sesuai undangan'));
+                    kegEl.appendChild(buildScheduleRow('Posyandu', 'Rutin bulanan'));
+                }
+
+                // Ketentuan Iuran & Denda
+                if (data.ketentuan_iuran) {
+                    setText('payment-total-note',
+                        'Total Iuran Bulanan: ' + formatRupiah(data.ketentuan_iuran.nominal_bulanan || 70000) + ' / bulan');
+                    setText('payment-due-note',
+                        'Jendela pembayaran resmi: ' + (data.ketentuan_iuran.jendela_jatuh_tempo || 'Tgl 25 – Tgl 2 bulan berikutnya') + '.');
+                }
+                if (data.kerja_bakti) {
+                    setText('payment-denda-kb', formatRupiah(data.kerja_bakti.denda_alpha || 20000));
+                }
+
+                // Ringkasan Pengurus & BAST Kas
+                if (data.pengurus) {
+                    setText('pengurus-bendahara-name', data.pengurus.bendahara);
+                    var st = data.pengurus.serah_terima_terakhir;
+                    if (st) {
+                        setText('serah-terima-box',
+                            '📋 ' + st.nomor_bast + ' (' + formatTanggalIndo(st.tanggal) + ')');
+                        setText('serah-terima-desc',
+                            'Saldo awal serah terima kas ' + formatRupiah(st.saldo_serah_terima) + '. ' + (st.catatan || ''));
+                    }
+                }
+
+                if (data.portal_url) {
+                    document.querySelectorAll('.live-portal-link-pengaduan').forEach(function(link) {
+                        link.href = data.portal_url.replace(/\/$/, '') + '/#/pengaduan';
+                    });
+                }
+            }
+
+            if (window.GHS_COMMUNITY_DATA) {
+                renderCommunityData(window.GHS_COMMUNITY_DATA);
+            }
+
             document.addEventListener('DOMContentLoaded', function() {
                 if (window.GHS_FINANCE_DATA) {
                     renderFinanceSection(window.GHS_FINANCE_DATA);
@@ -338,6 +441,20 @@
                     .catch(function() {
                         if (window.GHS_POPULATION_DATA) {
                             renderPopulasiData(window.GHS_POPULATION_DATA);
+                        }
+                    });
+
+                fetch('data/community_info.json?v=' + Date.now())
+                    .then(function(res) {
+                        if (!res.ok) throw new Error('HTTP ' + res.status);
+                        return res.json();
+                    })
+                    .then(function(data) {
+                        renderCommunityData(data);
+                    })
+                    .catch(function() {
+                        if (window.GHS_COMMUNITY_DATA) {
+                            renderCommunityData(window.GHS_COMMUNITY_DATA);
                         }
                     });
             });

@@ -115,27 +115,27 @@
             <div class="announcement-grid">
                 <div class="announcement-card scroll-fade">
                     <div class="announcement-header">
-                        <div class="announcement-badge urgent">PENTING</div>
-                        <div class="announcement-date">10 Agustus 2025</div>
+                        <div class="announcement-badge urgent">KERJA BAKTI</div>
+                        <div class="announcement-date" id="ann-kb-date">Agenda Lingkungan</div>
                     </div>
-                    <h3>Kerja Bakti Membersihakan Saluran Air</h3>
-                    <p>Seluruh warga diharapkan berpartisipasi dalam kerja bakti untuk membersihkan saluran irigasi Kegiatan dimulai pukul 07:00 WIB. Mari bersama-sama mempersiapkan perumahan kita untuk menyambut hari kemerdekaan!</p>
+                    <h3 id="ann-kb-title">Gotong Royong &amp; Kebersihan GHS</h3>
+                    <p id="ann-kb-desc">Informasi agenda kerja bakti terbaru disinkronkan otomatis dari portal warga GHS. Warga dapat memantau jadwal atau mengajukan konfirmasi izin via portal maupun HasanahBot.</p>
                 </div>
                 <div class="announcement-card scroll-fade">
                     <div class="announcement-header">
-                        <div class="announcement-badge info">JADWAL</div>
-                        <div class="announcement-date">Minggu Ini</div>
+                        <div class="announcement-badge info">JADWAL RONDA</div>
+                        <div class="announcement-date" id="ann-ronda-date">Setiap Sabtu Malam</div>
                     </div>
-                    <h3>Jadwal Ronda Malam</h3>
-                    <p>Minggu ini (16 Agustus) giliran **Blok D** untuk ronda malam (22:00 - 03:30). Selanjutnya Blok E, kemudian Blok A, Mari jaga keamanan bersama!</p>
+                    <h3 id="ann-ronda-title">Jadwal Ronda Malam (22:00 – 04:30 WIB)</h3>
+                    <p id="ann-ronda-desc">Rotasi 4 tim per-unit rumah sesuai pembagian Grup A–D aktif. Informasi tim bertugas mingguan dan pengajuan izin ronda tersedia melalui portal &amp; HasanahBot.</p>
                 </div>
                 <div class="announcement-card scroll-fade">
                     <div class="announcement-header">
-                        <div class="announcement-badge important">REMINDER</div>
-                        <div class="announcement-date">Setiap Bulan</div>
+                        <div class="announcement-badge important">IURAN KAS</div>
+                        <div class="announcement-date" id="ann-iuran-date">Setiap Bulan</div>
                     </div>
-                    <h3>Pembayaran Iuran Bulanan</h3>
-                    <p>Diingatkan kepada seluruh warga untuk melakukan pembayaran iuran bulanan sebelum tanggal 10 setiap bulannya. Transfer dapat dilakukan ke rekening bendahara yang tertera di bagian informasi iuran.</p>
+                    <h3 id="ann-iuran-title">Pembayaran Iuran Bulanan (Tgl 25 – Tgl 2)</h3>
+                    <p id="ann-iuran-desc">Jendela pembayaran iuran wajib bulanan (Rp70.000) dibuka setiap tanggal 25 hingga tanggal 2 bulan berikutnya melalui QRIS resmi atau rekening kas paguyuban.</p>
                 </div>
             </div>
         </div>
@@ -164,12 +164,12 @@
                         <div>📝 Administrasi & Pelayanan Warga</div>
                     </div>
                 </div>
-                <div class="management-card scroll-fade">
-                    <div class="position">Bendahara</div>
-                    <div class="name">Dalam Pemilihan</div>
+                <div class="management-card scroll-fade" id="pengurus-bendahara-card">
+                    <div class="position">Bendahara &amp; Pengelola Kas</div>
+                    <div class="name" id="pengurus-bendahara-name">Dikelola Ketua RT (Transisi)</div>
                     <div class="contact">
-                        <div style="color: #b45309; font-weight: 600;">⏳ Yusuf (Demisioner)</div>
-                        <div style="font-size: 0.8rem; color: #64748b; margin-top: 0.25rem;">Sementara belum ada bendahara definitif, masih progres pemilihan bendahara baru. Kas dikelola langsung Ketua RT.</div>
+                        <div id="serah-terima-box" style="color: #065f46; font-weight: 600;">📋 BAST-01/RT01-RW05/X/2026 (31 Okt 2026)</div>
+                        <div id="serah-terima-desc" style="font-size: 0.8rem; color: #64748b; margin-top: 0.25rem;">Pembukuan kas teraudit pada portal transparansi GHS Keuangan.</div>
                     </div>
                 </div>
             </div>
@@ -184,48 +184,32 @@
             </div>
             <div class="schedule-grid">
                 <div class="schedule-card scroll-fade">
-                    <h3>🛡️ Jadwal Ronda Malam</h3>
-                    <div class="schedule-details">
+                    <h3>🛡️ Jadwal Ronda Malam (4 Minggu)</h3>
+                    <div class="schedule-details" id="schedule-ronda-details">
                         <div class="schedule-detail">
-                            <span>Waktu</span>
-                            <span>22:00 - 03:30 WIB</span>
+                            <span>Waktu Jaga</span>
+                            <span>22:00 – 04:30 WIB</span>
                         </div>
                         <div class="schedule-detail">
-                            <span>Minggu Depan</span>
-                            <span>Blok B & C</span>
-                        </div>
-                        <div class="schedule-detail">
-                            <span>2 Minggu Lagi</span>
-                            <span>Blok D</span>
-                        </div>
-                        <div class="schedule-detail">
-                            <span>3 Minggu Lagi</span>
-                            <span>Blok E</span>
-                        </div>
-                        <div class="schedule-detail">
-                            <span>4 Minggu Lagi</span>
-                            <span>Blok A</span>
+                            <span>Pola Rotasi</span>
+                            <span>4 Tim (Grup A, B, C, D)</span>
                         </div>
                     </div>
                 </div>
                 <div class="schedule-card scroll-fade">
-                    <h3>🏠 Kegiatan Perumahan</h3>
-                    <div class="schedule-details">
+                    <h3>🏠 Agenda &amp; Kegiatan Warga</h3>
+                    <div class="schedule-details" id="schedule-kegiatan-details">
                         <div class="schedule-detail">
                             <span>Kerja Bakti</span>
-                            <span>10 Agustus 2025</span>
+                            <span>Sesuai agenda terjadwal</span>
                         </div>
                         <div class="schedule-detail">
-                            <span>Lomba 17 Agustusan</span>
-                            <span>17 Agustus 2025</span>
-                        </div>
-                        <div class="schedule-detail">
-                            <span>Rapat Bulanan</span>
-                            <span>Setiap Akhir Bulan</span>
+                            <span>Rapat Warga</span>
+                            <span>Akhir bulan / sesuai undangan</span>
                         </div>
                         <div class="schedule-detail">
                             <span>Posyandu</span>
-                            <span>Setiap tanggal 25</span>
+                            <span>Rutin bulanan</span>
                         </div>
                     </div>
                 </div>
@@ -291,15 +275,15 @@
                     </div>
                 </div>
                 <div style="background: rgba(45, 125, 50, 0.1); border-left: 4px solid #2d7d32; padding: 1rem 1.25rem; border-radius: 8px; margin-top: 1.5rem; text-align: left;">
-                    <strong style="color: #1b5e20;">Total Iuran Bulanan: Rp70.000 / bulan</strong>
-                    <p style="margin: 0.25rem 0 0; font-size: 0.9rem; color: #475569;">Berdasarkan hasil Musyawarah Warga. Pembayaran jatuh tempo sebelum tanggal 10 setiap bulannya ke Bendahara atau Koordinator Blok masing-masing.</p>
+                    <strong style="color: #1b5e20;" id="payment-total-note">Total Iuran Bulanan: Rp70.000 / bulan</strong>
+                    <p id="payment-due-note" style="margin: 0.25rem 0 0; font-size: 0.9rem; color: #475569;">Jendela pembayaran resmi setiap <strong>tanggal 25 hingga tanggal 2 bulan berikutnya</strong> via Portal Warga / QRIS resmi RT GHS.</p>
                 </div>
 
-                <h3 style="margin-top: 2rem;">Sumbangan & Iuran Kegiatan</h3>
+                <h3 style="margin-top: 2rem;">Sumbangan &amp; Iuran Kegiatan</h3>
                 <div class="payment-grid">
                     <div class="payment-item">
-                        <h4>Denda Absen Kerja Bakti</h4>
-                        <span class="amount">Rp25.000 (Kompensasi)</span>
+                        <h4>Denda Alpha Kerja Bakti / Ronda</h4>
+                        <span class="amount" id="payment-denda-kb">Rp20.000</span>
                     </div>
                     <div class="payment-item">
                         <h4>Iuran Hari Besar / Sosial</h4>
@@ -766,30 +750,14 @@
                     <a href="https://wa.me/6285717223889" target="_blank" class="btn-primary" style="margin-top: 1rem;">WhatsApp Ketua RT</a>
                 </div>
                 <div class="contact-form scroll-fade">
-                    <form>
-                        <div class="form-group">
-                            <label for="name">Nama Lengkap</label>
-                            <input type="text" id="name" name="name" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Nomor HP</label>
-                            <input type="tel" id="phone" name="phone" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="subject">Perihal</label>
-                            <select id="subject" name="subject" required>
-                                <option value="" disabled selected>Pilih salah satu</option>
-                                <option value="laporan">Laporan / Pengaduan</option>
-                                <option value="saran">Saran & Masukan</option>
-                                <option value="lainnya">Lainnya</option>
-                            </select>
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Pesan</label>
-                            <textarea id="message" name="message" rows="5" required></textarea>
-                        </div>
-                        <button type="submit" class="btn-primary" style="width: 100%;">Kirim Pesan</button>
-                    </form>
+                    <h3>Portal Layanan &amp; Pengaduan Resmi</h3>
+                    <p style="color: #475569; margin: 0.75rem 0 1.25rem; line-height: 1.6;">
+                        Untuk laporan, pengaduan lingkungan, permohonan surat pengantar, dan konfirmasi pembayaran iuran yang tercatat dan terpantau pengurus, silakan gunakan kanal resmi Portal Warga GHS:
+                    </p>
+                    <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                        <a href="https://ghs.supd2.net/#/pengaduan" target="_blank" rel="noopener noreferrer" class="btn-primary live-portal-link-pengaduan" style="text-align: center;">Buka Portal Pengaduan Warga</a>
+                        <a href="https://ghs.supd2.net" target="_blank" rel="noopener noreferrer" class="btn-secondary live-portal-link" style="text-align: center; border: 1px solid #cbd5e1; padding: 0.75rem 1rem; border-radius: 8px; font-weight: 600;">Masuk Portal Kas &amp; Kependudukan GHS</a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -824,9 +792,10 @@
         </div>
     </footer>
 
-    <script src="js/finance_data.js?v=20261106_1752"></script>
-    <script src="js/population_data.js?v=20261203_1"></script>
-    <script src="js/script.js?v=20261203_1"></script>
+    <script src="js/finance_data.js?v=20261207_1"></script>
+    <script src="js/population_data.js?v=20261207_1"></script>
+    <script src="js/community_data.js?v=20261207_1"></script>
+    <script src="js/script.js?v=20261207_1"></script>
     <script>
         // Sinkronisasi Tema Aktif dari Konfigurasi Server (RBAC Admin Terpusat)
         (function() {
