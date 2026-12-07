@@ -190,7 +190,9 @@
                         var nominalColor = isKeluar ? '#c62828' : '#1b5e20';
                         var prefix = isKeluar ? '-' : '+';
                         var uraianText = tx.uraian || tx.kategori || 'Transaksi Kas';
-                        if (tx.nama_warga && tx.nama_warga !== 'Petugas Keamanan' && tx.nama_warga !== 'Petugas Kebersihan') {
+                        var katLower = (tx.kategori || '').toLowerCase();
+                        var isIuranAtauTarikan = katLower.indexOf('iuran') !== -1 || katLower.indexOf('tarikan') !== -1;
+                        if (!isIuranAtauTarikan && tx.nama_warga && tx.nama_warga !== 'Petugas Keamanan' && tx.nama_warga !== 'Petugas Kebersihan') {
                             if (!uraianText.toUpperCase().includes(tx.nama_warga.toUpperCase())) {
                                 uraianText += ' (' + tx.nama_warga + ')';
                             }
@@ -225,7 +227,87 @@
                 renderFinanceSection(window.GHS_FINANCE_DATA);
             }
 
-            // Lakukan polling/fetch asinkron data terbaru dari JSON
+            // ==============================================================
+            // Statistik Kependudukan (agregat saja, tanpa PII)
+            // ==============================================================
+            var KATEGORI_LABEL = {
+                balita: 'Balita',
+                anak_sekolah: 'Anak Sekolah',
+                remaja: 'Remaja',
+                produktif: 'Produktif',
+                lansia: 'Lansia'
+            };
+            var RENTANG_LABEL = {
+                '0-4': '0–4 th', '5-6': '5–6 th', '7-12': '7–12 th',
+                '13-15': '13–15 th', '16-18': '16–18 th',
+                '19-59': '19–59 th', '60+': '60+ th'
+            };
+
+            function renderPopulasiData(data) {
+                if (!data) return;
+                var setText = function(id, val) {
+                    var el = document.getElementById(id);
+                    if (el) el.textContent = val;
+                };
+
+                setText('populasi-update-text', 'Update: ' + (data.updated_at || '—'));
+                setText('populasi-total', data.total_jiwa != null ? data.total_jiwa : '—');
+                setText('populasi-total-sub',
+                    (data.total_kk != null ? data.total_kk + ' KK terdata' : 'dari KK terdata'));
+
+                var total = data.total_jiwa || 0;
+                var pct = function(n) {
+                    return total > 0 ? Math.round((n / total) * 100) + '%' : '';
+                };
+                setText('populasi-laki', data.laki_laki != null ? data.laki_laki : '—');
+                setText('populasi-laki-sub', pct(data.laki_laki || 0) + ' dari total');
+                setText('populasi-perempuan', data.perempuan != null ? data.perempuan : '—');
+                setText('populasi-perempuan-sub', pct(data.perempuan || 0) + ' dari total');
+
+                var kategoriEl = document.getElementById('populasi-kategori');
+                if (kategoriEl && data.kategori_usia) {
+                    var maxKat = Math.max.apply(null,
+                        Object.keys(data.kategori_usia).map(function(k) {
+                            return data.kategori_usia[k];
+                        }).concat([1]));
+                    kategoriEl.innerHTML = Object.keys(KATEGORI_LABEL).map(function(k) {
+                        var n = data.kategori_usia[k] || 0;
+                        var w = Math.round((n / maxKat) * 100);
+                        return '<div class="population-bar-row">' +
+                            '<span class="nama">' + KATEGORI_LABEL[k] + '</span>' +
+                            '<span class="bar"><span style="width:' + w + '%"></span></span>' +
+                            '<span class="nilai">' + n + '</span>' +
+                            '</div>';
+                    }).join('');
+                }
+
+                var rentangEl = document.getElementById('populasi-rentang');
+                if (rentangEl && data.sebaran_rentang) {
+                    var maxRen = Math.max.apply(null,
+                        Object.keys(data.sebaran_rentang).map(function(k) {
+                            return data.sebaran_rentang[k];
+                        }).concat([1]));
+                    rentangEl.innerHTML = Object.keys(RENTANG_LABEL).map(function(k) {
+                        var n = data.sebaran_rentang[k] || 0;
+                        var w = Math.round((n / maxRen) * 100);
+                        return '<div class="population-bar-row">' +
+                            '<span class="nama">' + RENTANG_LABEL[k] + '</span>' +
+                            '<span class="bar"><span style="width:' + w + '%"></span></span>' +
+                            '<span class="nilai">' + n + '</span>' +
+                            '</div>';
+                    }).join('');
+                }
+
+                if (data.sumber) {
+                    setText('populasi-sumber-note', ' Sumber: ' + data.sumber + '.');
+                }
+            }
+
+            // Render sinkron dari population_data.js bila tersedia
+            if (window.GHS_POPULATION_DATA) {
+                renderPopulasiData(window.GHS_POPULATION_DATA);
+            }
+
             document.addEventListener('DOMContentLoaded', function() {
                 if (window.GHS_FINANCE_DATA) {
                     renderFinanceSection(window.GHS_FINANCE_DATA);
@@ -242,6 +324,20 @@
                         // Fallback aman ke window.GHS_FINANCE_DATA
                         if (window.GHS_FINANCE_DATA) {
                             renderFinanceSection(window.GHS_FINANCE_DATA);
+                        }
+                    });
+
+                fetch('data/population_stats.json?v=' + Date.now())
+                    .then(function(res) {
+                        if (!res.ok) throw new Error('HTTP ' + res.status);
+                        return res.json();
+                    })
+                    .then(function(data) {
+                        renderPopulasiData(data);
+                    })
+                    .catch(function() {
+                        if (window.GHS_POPULATION_DATA) {
+                            renderPopulasiData(window.GHS_POPULATION_DATA);
                         }
                     });
             });

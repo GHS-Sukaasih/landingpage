@@ -39,6 +39,7 @@
                 <a href="#facilities">Fasilitas</a>
                 <a href="#payment">Iuran</a>
                 <a href="#financial-info">Keuangan</a>
+                <a href="#population-info">Kependudukan</a>
                 <a href="ad-art.html" style="color: #2d7d32; font-weight: 700;">AD/ART</a>
                 <a href="#gallery">Galeri</a>
                 <a href="#contact">Kontak</a>
@@ -639,6 +640,62 @@
         </div>
     </section>
 
+    <section id="population-info" class="financial-info">
+        <div class="container">
+            <div class="section-title scroll-fade">
+                <h2>Statistik Kependudukan</h2>
+                <p>Data agregat warga terdata — tanpa data pribadi (nama, NIK, nomor KK, alamat rumah)</p>
+            </div>
+
+            <div class="financial-card scroll-fade" style="text-align: left; padding: 2rem 2.25rem;">
+                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1.5rem;">
+                    <div class="finance-badge-verified">
+                        <span>🛡️</span>
+                        <span>Data Riil Sistem Kependudukan GHS</span>
+                        <span>(<span id="populasi-update-text">Memuat…</span>)</span>
+                    </div>
+                    <a href="data/population_stats.json" target="_blank" style="font-size: 0.85rem; color: #2d7d32; font-weight: 600; text-decoration: none;">Unduh Data Agregat (JSON) &rarr;</a>
+                </div>
+
+                <div class="population-grid">
+                    <div class="population-card total">
+                        <div class="label">Total Jiwa</div>
+                        <div class="amount" id="populasi-total">—</div>
+                        <div class="sub-detail" id="populasi-total-sub">dari KK terdata</div>
+                    </div>
+                    <div class="population-card laki">
+                        <div class="label">Laki-laki</div>
+                        <div class="amount" id="populasi-laki">—</div>
+                        <div class="sub-detail" id="populasi-laki-sub">&nbsp;</div>
+                    </div>
+                    <div class="population-card perempuan">
+                        <div class="label">Perempuan</div>
+                        <div class="amount" id="populasi-perempuan">—</div>
+                        <div class="sub-detail" id="populasi-perempuan-sub">&nbsp;</div>
+                    </div>
+                </div>
+
+                <div class="population-breakdown">
+                    <div class="population-panel">
+                        <h4>Kelompok Usia</h4>
+                        <div id="populasi-kategori"></div>
+                    </div>
+                    <div class="population-panel">
+                        <h4>Sebaran Usia</h4>
+                        <div id="populasi-rentang"></div>
+                    </div>
+                </div>
+
+                <div class="population-note">
+                    <strong>ℹ️ Keterangan:</strong> Statistik dihitung otomatis dari basis data <em>GHS Keuangan Engine</em>
+                    (registri kependudukan hasil pemetaan KK). Halaman ini hanya menampilkan angka agregat —
+                    <strong>tidak pernah</strong> memuat nama, NIK, nomor KK, atau alamat rumah warga.
+                    <span id="populasi-sumber-note"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section id="gallery" class="gallery">
         <div class="container">
             <div class="section-title scroll-fade">
@@ -768,7 +825,8 @@
     </footer>
 
     <script src="js/finance_data.js?v=20261106_1752"></script>
-    <script src="js/script.js?v=20261106_1752"></script>
+    <script src="js/population_data.js?v=20261203_1"></script>
+    <script src="js/script.js?v=20261203_1"></script>
     <script>
         // Sinkronisasi Tema Aktif dari Konfigurasi Server (RBAC Admin Terpusat)
         (function() {

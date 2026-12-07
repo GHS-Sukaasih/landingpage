@@ -1,18 +1,18 @@
-// Data Keuangan GHS - Terakhir diperbarui: 2026-12-05 14:38 WIB
+// Data Keuangan GHS - Terakhir diperbarui: 2026-12-07 09:19 WIB
 window.GHS_FINANCE_DATA = {
-  "updated_at": "2026-12-05 14:38 WIB",
+  "updated_at": "2026-12-07 09:19 WIB",
   "portal_url": "https://ghs.supd2.net",
-  "saldo_kas": 5897038.0,
-  "total_pemasukan": 50890000.0,
-  "count_pemasukan": 929,
-  "total_pengeluaran": 44992962.0,
-  "count_pengeluaran": 111,
-  "saldo_cash": 4777038.0,
+  "saldo_kas": 5767038.0,
+  "total_pemasukan": 50960000.0,
+  "count_pemasukan": 930,
+  "total_pengeluaran": 45192962.0,
+  "count_pengeluaran": 113,
+  "saldo_cash": 4647038.0,
   "saldo_digital": 1120000.0,
   "warga": {
     "total": 73,
-    "dihuni": 62,
-    "kosong": 11
+    "dihuni": 59,
+    "kosong": 14
   },
   "kategori_pengeluaran": [
     {
@@ -37,8 +37,8 @@ window.GHS_FINANCE_DATA = {
     },
     {
       "kategori": "Operasional Ronda",
-      "total": 1800000.0,
-      "count": 18
+      "total": 1900000.0,
+      "count": 19
     },
     {
       "kategori": "Acara Warga",
@@ -57,8 +57,8 @@ window.GHS_FINANCE_DATA = {
     },
     {
       "kategori": "Kerja Bakti",
-      "total": 479000.0,
-      "count": 3
+      "total": 579000.0,
+      "count": 4
     },
     {
       "kategori": "Dana Sosial",
@@ -69,100 +69,100 @@ window.GHS_FINANCE_DATA = {
   "kategori_pemasukan": [
     {
       "kategori": "Iuran Bulanan Warga",
-      "total": 50890000.0,
-      "count": 929
+      "total": 50960000.0,
+      "count": 930
     }
   ],
   "transaksi_terbaru": [
     {
+      "tanggal": "2026-12-06",
+      "jenis": "Pengeluaran",
+      "kategori": "Kerja Bakti",
+      "uraian": "Konsumsi kerja bakti",
+      "nominal": 100000.0,
+      "metode_kas": "Cash",
+      "nama_warga": "Pak asep"
+    },
+    {
+      "tanggal": "2026-12-05",
+      "jenis": "Pengeluaran",
+      "kategori": "Operasional Ronda",
+      "uraian": "Ronda  Grup C blok D",
+      "nominal": 100000.0,
+      "metode_kas": "Cash",
+      "nama_warga": "Bang Yudi"
+    },
+    {
       "tanggal": "2026-12-05",
       "jenis": "Pemasukan",
       "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-11 - UJANG (C4)",
+      "uraian": "Iuran Bulanan 2026-10",
       "nominal": 70000.0,
       "metode_kas": "Cash",
-      "nama_warga": "UJANG"
+      "nama_warga": null
+    },
+    {
+      "tanggal": "2026-12-05",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-11",
+      "nominal": 70000.0,
+      "metode_kas": "Cash",
+      "nama_warga": null
     },
     {
       "tanggal": "2026-12-04",
       "jenis": "Pemasukan",
       "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-11 - PURBA (E7)",
+      "uraian": "Iuran Bulanan 2026-11",
       "nominal": 70000.0,
       "metode_kas": "Cash",
-      "nama_warga": "PURBA"
+      "nama_warga": null
     },
     {
       "tanggal": "2026-12-04",
       "jenis": "Pemasukan",
       "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-10 - WAHYU (A4) (Oktober dan November)",
+      "uraian": "Iuran Bulanan 2026-10",
       "nominal": 140000.0,
       "metode_kas": "Digital",
-      "nama_warga": "WAHYU"
+      "nama_warga": null
     },
     {
       "tanggal": "2026-12-04",
       "jenis": "Pemasukan",
       "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-10 - ALDI / MA2 FAZEL (A2) (Oktober dan November)",
+      "uraian": "Iuran Bulanan 2026-10",
       "nominal": 140000.0,
       "metode_kas": "Cash",
-      "nama_warga": "ALDI / MA2 FAZEL"
+      "nama_warga": null
     },
     {
       "tanggal": "2026-12-03",
       "jenis": "Pemasukan",
       "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-11 - AMUD (A6) (Hanya sanggup 50)",
+      "uraian": "Iuran Bulanan 2026-11",
       "nominal": 50000.0,
       "metode_kas": "Cash",
-      "nama_warga": "AMUD"
+      "nama_warga": null
     },
     {
       "tanggal": "2026-12-02",
       "jenis": "Pemasukan",
       "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-11 - PUTRO (D7) (Iyuran bulanan November)",
+      "uraian": "Iuran Bulanan 2026-11",
       "nominal": 70000.0,
       "metode_kas": "Cash",
-      "nama_warga": "PUTRO"
+      "nama_warga": null
     },
     {
       "tanggal": "2026-12-02",
       "jenis": "Pemasukan",
       "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-10 - BU WURI (B7)",
+      "uraian": "Iuran Bulanan 2026-10",
       "nominal": 70000.0,
       "metode_kas": "Cash",
-      "nama_warga": "BU WURI"
-    },
-    {
-      "tanggal": "2026-12-02",
-      "jenis": "Pengeluaran",
-      "kategori": "Biaya Kebersihan",
-      "uraian": "Bayar petugas kebersihan",
-      "nominal": 1000000.0,
-      "metode_kas": "Cash",
-      "nama_warga": "Petugas kebersihan"
-    },
-    {
-      "tanggal": "2026-12-02",
-      "jenis": "Pengeluaran",
-      "kategori": "Biaya Keamanan",
-      "uraian": "Bang awang",
-      "nominal": 1000000.0,
-      "metode_kas": "Cash",
-      "nama_warga": "Petugas keamanan"
-    },
-    {
-      "tanggal": "2026-12-02",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-11 - TASRIFIN (E16)",
-      "nominal": 70000.0,
-      "metode_kas": "Cash",
-      "nama_warga": "TASRIFIN"
+      "nama_warga": null
     }
   ],
   "arus_bulanan": [
@@ -193,8 +193,8 @@ window.GHS_FINANCE_DATA = {
     },
     {
       "periode": "2026-12",
-      "pemasukan": 2080000.0,
-      "pengeluaran": 2000000.0
+      "pemasukan": 2150000.0,
+      "pengeluaran": 2200000.0
     }
   ]
 };
