@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-07 10:43 WIB",
+  "updated_at": "2026-12-08 21:00 WIB",
   "portal_url": "https://ghs.supd2.net",
-  "saldo_kas": 5767038.0,
-  "total_pemasukan": 50960000.0,
-  "count_pemasukan": 930,
+  "saldo_kas": 5907038.0,
+  "total_pemasukan": 51100000.0,
+  "count_pemasukan": 932,
   "total_pengeluaran": 45192962.0,
   "count_pengeluaran": 113,
-  "saldo_cash": 4647038.0,
+  "saldo_cash": 4787038.0,
   "saldo_digital": 1120000.0,
   "warga": {
     "total": 73,
@@ -68,11 +68,29 @@
   "kategori_pemasukan": [
     {
       "kategori": "Iuran Bulanan Warga",
-      "total": 50960000.0,
-      "count": 930
+      "total": 51100000.0,
+      "count": 932
     }
   ],
   "transaksi_terbaru": [
+    {
+      "tanggal": "2026-12-08",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-11",
+      "nominal": 70000.0,
+      "metode_kas": "Cash",
+      "nama_warga": null
+    },
+    {
+      "tanggal": "2026-12-08",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-11",
+      "nominal": 70000.0,
+      "metode_kas": "Cash",
+      "nama_warga": null
+    },
     {
       "tanggal": "2026-12-06",
       "jenis": "Pengeluaran",
@@ -144,24 +162,6 @@
       "nominal": 50000.0,
       "metode_kas": "Cash",
       "nama_warga": null
-    },
-    {
-      "tanggal": "2026-12-02",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-11",
-      "nominal": 70000.0,
-      "metode_kas": "Cash",
-      "nama_warga": null
-    },
-    {
-      "tanggal": "2026-12-02",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-10",
-      "nominal": 70000.0,
-      "metode_kas": "Cash",
-      "nama_warga": null
     }
   ],
   "arus_bulanan": [
@@ -192,7 +192,7 @@
     },
     {
       "periode": "2026-12",
-      "pemasukan": 2150000.0,
+      "pemasukan": 2290000.0,
       "pengeluaran": 2200000.0
     }
   ]
