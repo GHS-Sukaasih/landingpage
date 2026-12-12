@@ -1,13 +1,13 @@
-// Data Keuangan GHS - Terakhir diperbarui: 2026-12-10 21:00 WIB
+// Data Keuangan GHS - Terakhir diperbarui: 2026-12-12 21:00 WIB
 window.GHS_FINANCE_DATA = {
-  "updated_at": "2026-12-10 21:00 WIB",
+  "updated_at": "2026-12-12 21:00 WIB",
   "portal_url": "https://ghs.supd2.net",
-  "saldo_kas": 6047038.0,
-  "total_pemasukan": 51240000.0,
-  "count_pemasukan": 934,
+  "saldo_kas": 6117038.0,
+  "total_pemasukan": 51310000.0,
+  "count_pemasukan": 935,
   "total_pengeluaran": 45192962.0,
   "count_pengeluaran": 113,
-  "saldo_cash": 4927038.0,
+  "saldo_cash": 4997038.0,
   "saldo_digital": 1120000.0,
   "warga": {
     "total": 73,
@@ -69,11 +69,20 @@ window.GHS_FINANCE_DATA = {
   "kategori_pemasukan": [
     {
       "kategori": "Iuran Bulanan Warga",
-      "total": 51240000.0,
-      "count": 934
+      "total": 51310000.0,
+      "count": 935
     }
   ],
   "transaksi_terbaru": [
+    {
+      "tanggal": "2026-12-12",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-11",
+      "nominal": 70000.0,
+      "metode_kas": "Cash",
+      "nama_warga": null
+    },
     {
       "tanggal": "2026-12-10",
       "jenis": "Pemasukan",
@@ -154,15 +163,6 @@ window.GHS_FINANCE_DATA = {
       "nominal": 70000.0,
       "metode_kas": "Cash",
       "nama_warga": null
-    },
-    {
-      "tanggal": "2026-12-04",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-10",
-      "nominal": 140000.0,
-      "metode_kas": "Digital",
-      "nama_warga": null
     }
   ],
   "arus_bulanan": [
@@ -193,7 +193,7 @@ window.GHS_FINANCE_DATA = {
     },
     {
       "periode": "2026-12",
-      "pemasukan": 2430000.0,
+      "pemasukan": 2500000.0,
       "pengeluaran": 2200000.0
     }
   ]
