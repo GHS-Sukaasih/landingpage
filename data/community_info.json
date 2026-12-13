@@ -1,20 +1,11 @@
 {
-  "updated_at": "2026-12-07 10:43 WIB",
+  "updated_at": "2026-12-13 21:00 WIB",
   "portal_url": "https://ghs.supd2.net",
   "ronda": {
     "status_kebijakan": "menunggu_persetujuan",
     "jam": "22:00 – 04:30 WIB",
     "denda_alpha": 20000.0,
     "jadwal_4_minggu": [
-      {
-        "tanggal": "2026-12-12",
-        "hari": "Sabtu",
-        "jam": "22:00 – 04:30 WIB",
-        "tim": 4,
-        "nama_tim": "Tim 4",
-        "blok": "E2-E12, E14-E21",
-        "is_pengecualian": false
-      },
       {
         "tanggal": "2026-12-19",
         "hari": "Sabtu",
@@ -40,6 +31,15 @@
         "tim": 3,
         "nama_tim": "Tim 3",
         "blok": "D3-D12, D14-D20, E1",
+        "is_pengecualian": false
+      },
+      {
+        "tanggal": "2027-01-09",
+        "hari": "Sabtu",
+        "jam": "22:00 – 04:30 WIB",
+        "tim": 4,
+        "nama_tim": "Tim 4",
+        "blok": "E2-E12, E14-E21",
         "is_pengecualian": false
       }
     ]
