@@ -1,21 +1,12 @@
-// Informasi Komunitas GHS (Non-PII) - Diperbarui: 2026-12-13 21:00 WIB
+// Informasi Komunitas GHS (Non-PII) - Diperbarui: 2026-12-20 21:00 WIB
 window.GHS_COMMUNITY_DATA = {
-  "updated_at": "2026-12-13 21:00 WIB",
+  "updated_at": "2026-12-20 21:00 WIB",
   "portal_url": "https://ghs.supd2.net",
   "ronda": {
     "status_kebijakan": "menunggu_persetujuan",
     "jam": "22:00 – 04:30 WIB",
     "denda_alpha": 20000.0,
     "jadwal_4_minggu": [
-      {
-        "tanggal": "2026-12-19",
-        "hari": "Sabtu",
-        "jam": "22:00 – 04:30 WIB",
-        "tim": 1,
-        "nama_tim": "Tim 1",
-        "blok": "A1-A12, B1-B7",
-        "is_pengecualian": false
-      },
       {
         "tanggal": "2026-12-26",
         "hari": "Sabtu",
@@ -41,6 +32,15 @@ window.GHS_COMMUNITY_DATA = {
         "tim": 4,
         "nama_tim": "Tim 4",
         "blok": "E2-E12, E14-E21",
+        "is_pengecualian": false
+      },
+      {
+        "tanggal": "2027-01-16",
+        "hari": "Sabtu",
+        "jam": "22:00 – 04:30 WIB",
+        "tim": 1,
+        "nama_tim": "Tim 1",
+        "blok": "A1-A12, B1-B7",
         "is_pengecualian": false
       }
     ]
