@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-22 21:00 WIB",
+  "updated_at": "2026-12-23 21:00 WIB",
   "portal_url": "https://ghs.supd2.net",
-  "saldo_kas": 6707038.0,
-  "total_pemasukan": 52100000.0,
-  "count_pemasukan": 941,
+  "saldo_kas": 6777038.0,
+  "total_pemasukan": 52170000.0,
+  "count_pemasukan": 942,
   "total_pengeluaran": 45392962.0,
   "count_pengeluaran": 115,
   "saldo_cash": 5447038.0,
-  "saldo_digital": 1260000.0,
+  "saldo_digital": 1330000.0,
   "warga": {
     "total": 73,
     "dihuni": 60,
@@ -68,11 +68,20 @@
   "kategori_pemasukan": [
     {
       "kategori": "Iuran Bulanan Warga",
-      "total": 52100000.0,
-      "count": 941
+      "total": 52170000.0,
+      "count": 942
     }
   ],
   "transaksi_terbaru": [
+    {
+      "tanggal": "2026-12-23",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-12",
+      "nominal": 70000.0,
+      "metode_kas": "Digital",
+      "nama_warga": null
+    },
     {
       "tanggal": "2026-12-22",
       "jenis": "Pemasukan",
@@ -153,15 +162,6 @@
       "nominal": 70000.0,
       "metode_kas": "Cash",
       "nama_warga": null
-    },
-    {
-      "tanggal": "2026-12-10",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-11",
-      "nominal": 70000.0,
-      "metode_kas": "Cash",
-      "nama_warga": null
     }
   ],
   "arus_bulanan": [
@@ -192,7 +192,7 @@
     },
     {
       "periode": "2026-12",
-      "pemasukan": 3290000.0,
+      "pemasukan": 3360000.0,
       "pengeluaran": 2400000.0
     }
   ]
