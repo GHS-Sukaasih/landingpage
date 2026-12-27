@@ -1,13 +1,13 @@
-// Data Keuangan GHS - Terakhir diperbarui: 2026-12-24 09:25 WIB
+// Data Keuangan GHS - Terakhir diperbarui: 2026-12-27 21:00 WIB
 window.GHS_FINANCE_DATA = {
-  "updated_at": "2026-12-24 09:25 WIB",
+  "updated_at": "2026-12-27 21:00 WIB",
   "portal_url": "https://ghs.supd2.net",
-  "saldo_kas": 6847038.0,
+  "saldo_kas": 6747038.0,
   "total_pemasukan": 52240000.0,
   "count_pemasukan": 943,
-  "total_pengeluaran": 45392962.0,
-  "count_pengeluaran": 115,
-  "saldo_cash": 5517038.0,
+  "total_pengeluaran": 45492962.0,
+  "count_pengeluaran": 116,
+  "saldo_cash": 5417038.0,
   "saldo_digital": 1330000.0,
   "warga": {
     "total": 73,
@@ -37,8 +37,8 @@ window.GHS_FINANCE_DATA = {
     },
     {
       "kategori": "Operasional Ronda",
-      "total": 2100000.0,
-      "count": 21
+      "total": 2200000.0,
+      "count": 22
     },
     {
       "kategori": "Acara Warga",
@@ -74,6 +74,15 @@ window.GHS_FINANCE_DATA = {
     }
   ],
   "transaksi_terbaru": [
+    {
+      "tanggal": "2026-12-26",
+      "jenis": "Pengeluaran",
+      "kategori": "Operasional Ronda",
+      "uraian": "Ronda",
+      "nominal": 100000.0,
+      "metode_kas": "Cash",
+      "nama_warga": "Pak Asep blok c"
+    },
     {
       "tanggal": "2026-12-24",
       "jenis": "Pemasukan",
@@ -154,15 +163,6 @@ window.GHS_FINANCE_DATA = {
       "nominal": 490000.0,
       "metode_kas": "Cash",
       "nama_warga": null
-    },
-    {
-      "tanggal": "2026-12-12",
-      "jenis": "Pengeluaran",
-      "kategori": "Operasional Ronda",
-      "uraian": "Petugas ronda blok E",
-      "nominal": 100000.0,
-      "metode_kas": "Cash",
-      "nama_warga": "Saipul"
     }
   ],
   "arus_bulanan": [
@@ -194,7 +194,7 @@ window.GHS_FINANCE_DATA = {
     {
       "periode": "2026-12",
       "pemasukan": 3430000.0,
-      "pengeluaran": 2400000.0
+      "pengeluaran": 2500000.0
     }
   ]
 };
