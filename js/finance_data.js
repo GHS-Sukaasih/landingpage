@@ -1,13 +1,13 @@
-// Data Keuangan GHS - Terakhir diperbarui: 2026-12-27 21:00 WIB
+// Data Keuangan GHS - Terakhir diperbarui: 2026-12-29 21:00 WIB
 window.GHS_FINANCE_DATA = {
-  "updated_at": "2026-12-27 21:00 WIB",
+  "updated_at": "2026-12-29 21:00 WIB",
   "portal_url": "https://ghs.supd2.net",
-  "saldo_kas": 6747038.0,
+  "saldo_kas": 6663038.0,
   "total_pemasukan": 52240000.0,
   "count_pemasukan": 943,
-  "total_pengeluaran": 45492962.0,
-  "count_pengeluaran": 116,
-  "saldo_cash": 5417038.0,
+  "total_pengeluaran": 45576962.0,
+  "count_pengeluaran": 117,
+  "saldo_cash": 5333038.0,
   "saldo_digital": 1330000.0,
   "warga": {
     "total": 73,
@@ -52,8 +52,8 @@ window.GHS_FINANCE_DATA = {
     },
     {
       "kategori": "Pembelian Perlengkapan",
-      "total": 799500.0,
-      "count": 4
+      "total": 883500.0,
+      "count": 5
     },
     {
       "kategori": "Kerja Bakti",
@@ -74,6 +74,15 @@ window.GHS_FINANCE_DATA = {
     }
   ],
   "transaksi_terbaru": [
+    {
+      "tanggal": "2026-12-29",
+      "jenis": "Pengeluaran",
+      "kategori": "Pembelian Perlengkapan",
+      "uraian": "Beli karung plastik sampah",
+      "nominal": 84000.0,
+      "metode_kas": "Cash",
+      "nama_warga": "Tria"
+    },
     {
       "tanggal": "2026-12-26",
       "jenis": "Pengeluaran",
@@ -154,15 +163,6 @@ window.GHS_FINANCE_DATA = {
       "nominal": 70000.0,
       "metode_kas": "Cash",
       "nama_warga": null
-    },
-    {
-      "tanggal": "2026-12-21",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-07",
-      "nominal": 490000.0,
-      "metode_kas": "Cash",
-      "nama_warga": null
     }
   ],
   "arus_bulanan": [
@@ -194,7 +194,7 @@ window.GHS_FINANCE_DATA = {
     {
       "periode": "2026-12",
       "pemasukan": 3430000.0,
-      "pengeluaran": 2500000.0
+      "pengeluaran": 2584000.0
     }
   ]
 };
