@@ -1,14 +1,14 @@
-// Data Keuangan GHS - Terakhir diperbarui: 2026-12-31 21:00 WIB
+// Data Keuangan GHS - Terakhir diperbarui: 2027-01-01 21:00 WIB
 window.GHS_FINANCE_DATA = {
-  "updated_at": "2026-12-31 21:00 WIB",
+  "updated_at": "2027-01-01 21:00 WIB",
   "portal_url": "https://ghs.supd2.net",
-  "saldo_kas": 6873038.0,
-  "total_pemasukan": 52450000.0,
-  "count_pemasukan": 946,
+  "saldo_kas": 6943038.0,
+  "total_pemasukan": 52520000.0,
+  "count_pemasukan": 947,
   "total_pengeluaran": 45576962.0,
   "count_pengeluaran": 117,
   "saldo_cash": 5333038.0,
-  "saldo_digital": 1540000.0,
+  "saldo_digital": 1610000.0,
   "warga": {
     "total": 73,
     "dihuni": 60,
@@ -69,11 +69,20 @@ window.GHS_FINANCE_DATA = {
   "kategori_pemasukan": [
     {
       "kategori": "Iuran Bulanan Warga",
-      "total": 52450000.0,
-      "count": 946
+      "total": 52520000.0,
+      "count": 947
     }
   ],
   "transaksi_terbaru": [
+    {
+      "tanggal": "2027-01-01",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-12",
+      "nominal": 70000.0,
+      "metode_kas": "Digital",
+      "nama_warga": null
+    },
     {
       "tanggal": "2026-12-31",
       "jenis": "Pemasukan",
@@ -154,23 +163,9 @@ window.GHS_FINANCE_DATA = {
       "nominal": 100000.0,
       "metode_kas": "Cash",
       "nama_warga": "Nitip mama Chelsea"
-    },
-    {
-      "tanggal": "2026-12-21",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-10",
-      "nominal": 70000.0,
-      "metode_kas": "Digital",
-      "nama_warga": null
     }
   ],
   "arus_bulanan": [
-    {
-      "periode": "2026-07",
-      "pemasukan": 3670000.0,
-      "pengeluaran": 2924291.0
-    },
     {
       "periode": "2026-08",
       "pemasukan": 3930000.0,
@@ -195,6 +190,11 @@ window.GHS_FINANCE_DATA = {
       "periode": "2026-12",
       "pemasukan": 3640000.0,
       "pengeluaran": 2584000.0
+    },
+    {
+      "periode": "2027-01",
+      "pemasukan": 70000.0,
+      "pengeluaran": 0
     }
   ]
 };
