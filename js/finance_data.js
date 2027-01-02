@@ -1,13 +1,13 @@
-// Data Keuangan GHS - Terakhir diperbarui: 2027-01-01 21:00 WIB
+// Data Keuangan GHS - Terakhir diperbarui: 2027-01-02 21:00 WIB
 window.GHS_FINANCE_DATA = {
-  "updated_at": "2027-01-01 21:00 WIB",
+  "updated_at": "2027-01-02 21:00 WIB",
   "portal_url": "https://ghs.supd2.net",
-  "saldo_kas": 6943038.0,
-  "total_pemasukan": 52520000.0,
-  "count_pemasukan": 947,
+  "saldo_kas": 7153038.0,
+  "total_pemasukan": 52730000.0,
+  "count_pemasukan": 950,
   "total_pengeluaran": 45576962.0,
   "count_pengeluaran": 117,
-  "saldo_cash": 5333038.0,
+  "saldo_cash": 5543038.0,
   "saldo_digital": 1610000.0,
   "warga": {
     "total": 73,
@@ -69,11 +69,38 @@ window.GHS_FINANCE_DATA = {
   "kategori_pemasukan": [
     {
       "kategori": "Iuran Bulanan Warga",
-      "total": 52520000.0,
-      "count": 947
+      "total": 52730000.0,
+      "count": 950
     }
   ],
   "transaksi_terbaru": [
+    {
+      "tanggal": "2027-01-02",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-12",
+      "nominal": 70000.0,
+      "metode_kas": "Cash",
+      "nama_warga": null
+    },
+    {
+      "tanggal": "2027-01-02",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-12",
+      "nominal": 70000.0,
+      "metode_kas": "Cash",
+      "nama_warga": null
+    },
+    {
+      "tanggal": "2027-01-01",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Bulanan Warga",
+      "uraian": "Iuran Bulanan 2026-12",
+      "nominal": 70000.0,
+      "metode_kas": "Cash",
+      "nama_warga": null
+    },
     {
       "tanggal": "2027-01-01",
       "jenis": "Pemasukan",
@@ -136,33 +163,6 @@ window.GHS_FINANCE_DATA = {
       "nominal": 70000.0,
       "metode_kas": "Cash",
       "nama_warga": null
-    },
-    {
-      "tanggal": "2026-12-23",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-12",
-      "nominal": 70000.0,
-      "metode_kas": "Digital",
-      "nama_warga": null
-    },
-    {
-      "tanggal": "2026-12-22",
-      "jenis": "Pemasukan",
-      "kategori": "Iuran Bulanan Warga",
-      "uraian": "Iuran Bulanan 2026-11",
-      "nominal": 20000.0,
-      "metode_kas": "Cash",
-      "nama_warga": null
-    },
-    {
-      "tanggal": "2026-12-22",
-      "jenis": "Pengeluaran",
-      "kategori": "Operasional Ronda",
-      "uraian": "Ronda blok A",
-      "nominal": 100000.0,
-      "metode_kas": "Cash",
-      "nama_warga": "Nitip mama Chelsea"
     }
   ],
   "arus_bulanan": [
@@ -193,7 +193,7 @@ window.GHS_FINANCE_DATA = {
     },
     {
       "periode": "2027-01",
-      "pemasukan": 70000.0,
+      "pemasukan": 280000.0,
       "pengeluaran": 0
     }
   ]
